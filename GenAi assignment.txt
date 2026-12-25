@@ -1,0 +1,29 @@
+1). What is AI?
+ai is basically a technology that helps machines to learn, think and solve problems like humans to some extent. i see ai as a digital assistant that learns from the information given to it and helps us make our work easier. for example, even the song recommendations we get on youtube are a part of ai.
+
+2). 2. what genai does for you that basic ai could not?
+as far as i understand, basic ai is mostly used to predict, classify or make decisions. for example, an expert system works based on a set of predefined rules. but genai can generate new content like text, images, code and even videos.
+a simple example is that a normal spam detection system can identify whether a mail is spam or not, but genai can actually help me write a reply to that mail.
+
+3. any info you may have about real agentic system (trainers app)
+from what i understand, agentic ai is something that not only gives answers but also tries to complete a task by planning and taking actions.
+for example, in a trainers app, instead of a trainer manually checking every student's performance, an ai agent could analyse their marks, identify their weak areas, prepare questions based on that and track their improvement.
+i am not completely familiar with the actual trainers app, but this is how i imagine an agentic system could be useful in it.
+
+4. ai output validations and guardrails
+ai may not be correct all the time, so we cannot blindly trust whatever it generates. output validation is like checking whether the answer given by ai is correct and follows the expected format.
+guardrails are more like boundaries given to ai. for example, we can restrict ai from sharing confidential information or generating harmful content.
+i would compare it with a teacher giving freedom to students but also setting certain rules inside the classroom.
+
+5. architecture of a complete ai system with ui and backend
+according to my understanding, a basic ai application can have a frontend where the user interacts, a backend which handles the request, an ai model which processes the request and a database to store the required information.for example, when a user asks a question in the ui, the backend receives it and communicates with the ai model. after checking the generated response, it sends the answer back to the user.
+
+6. where does mcp fit in ai architecture?
+mcp stands for model context protocol. from what i have understood, it acts like a common bridge between an ai application and external tools or data sources.
+for example, if an ai application needs to access a database, github or some external files, mcp provides a standard way to connect with them.
+i see mcp more like a universal charger, where instead of creating a different connection for every tool, we follow a common standard.
+
+7. your opinion on context vs prompt
+in my opinion, a prompt tells ai what to do, whereas context helps ai understand the situation before doing it.
+for example, if i ask ai to prepare a study plan, that is a prompt. but if i tell it that i am a beginner, i have only 2 days left and i am weak in programming, that becomes the context.
+personally i feel that even a simple prompt with good context can give a better answer than a lengthy prompt without proper context. both are important, but context makes the answer more relevant to the person using it.
